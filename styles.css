@@ -41,3 +41,13 @@ nav{box-shadow:0 -4px 16px #0001}nav button{display:flex;flex-direction:column;a
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips button{border:0;background:#fff;color:var(--b);border-radius:20px;min-height:40px;padding:6px 14px;font-weight:700;font-size:14px;font-family:inherit}
 .sec{margin-top:4px}
 .c-inv{--c1:#1E5FA6;--c2:#3b8ad9}.c-log{--c1:#17508a;--c2:#2a9db5}.c-ven{--c1:#1E5FA6;--c2:#5b7fd8}.c-seg{--c1:#163f73;--c2:#2a6bb0}.c-ia{--c1:#1E5FA6;--c2:#6c63d6}.c-quiz{--c1:#1E5FA6;--c2:#1f9a8c}.c-sug{--c1:#1E5FA6;--c2:#c96a00}
+
+.wl header,.wl nav{display:none}.wl body,body.wl{padding-bottom:0}.wl main{max-width:none;padding:0}
+.wel{position:relative;overflow:hidden;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(160deg,#163f73 0%,#1E5FA6 55%,#3b8ad9 100%)}
+.wel::before,.wel::after{content:"";position:absolute;border-radius:50%;background:#ffffff14;pointer-events:none}.wel::before{width:320px;height:320px;top:-110px;right:-100px}.wel::after{width:260px;height:260px;bottom:-90px;left:-90px}
+.wel>*{position:relative;z-index:1}.wel>.bg{position:absolute;font:800 260px Georgia,serif;opacity:.06;z-index:0;top:50%;left:50%;transform:translate(-50%,-50%)}
+.wel .lg{width:88px;height:88px;border-radius:24px;background:#fff;color:var(--b);display:grid;place-items:center;font:800 38px Georgia,serif;margin-bottom:14px;box-shadow:0 8px 24px #0004}
+.wel .chip{font-size:12px;font-weight:700;letter-spacing:.1em;background:#ffffff2e;padding:4px 12px;border-radius:20px}
+.wel h1{margin:14px 0 6px;font-size:32px;line-height:1.15}.wel p{margin:0 0 22px;font-size:17px;opacity:.93;max-width:420px}
+.wel .go{background:#fff;color:var(--b);border:0;font-size:19px;min-height:56px;width:100%;max-width:320px;border-radius:14px;box-shadow:0 6px 18px #0003}
+.wel .chips{justify-content:center;max-width:420px;margin:20px 0 18px}.wel .ghost{background:#ffffff1f;color:#fff;border-color:#ffffff88}
